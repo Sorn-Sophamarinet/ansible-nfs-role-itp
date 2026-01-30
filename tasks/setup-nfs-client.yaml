@@ -1,6 +1,7 @@
 - name: Update apt cache 
   apt: 
-    update_cache: yes 
+    update_cache: yes
+  ignore_errors: yes
 - name: Install nfs client 
   apt: 
     name: nfs-common 
